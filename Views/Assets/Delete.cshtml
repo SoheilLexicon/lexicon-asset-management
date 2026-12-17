@@ -1,0 +1,11 @@
+﻿@model AssetManagement.Models.Asset
+@{ ViewData["Title"] = "Delete equipment"; }
+<h1>Delete equipment</h1>
+<div class="card p-4 mt-3">
+    <p>Remove <strong>@Model.Brand @Model.Model</strong> from the inventory?</p>
+    <p>This action removes the equipment record.</p>
+    <form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+    </form>
+</div>

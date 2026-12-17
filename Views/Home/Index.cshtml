@@ -1,0 +1,31 @@
+﻿@{ ViewData["Title"] = "Dashboard"; }
+<section class="mb-4 p-4 p-md-5 rounded-4 text-white" style="background:#18354d;">
+    <h1 class="display-6 fw-bold">IT Asset Management</h1>
+    <p class="lead mb-4">Keep track of company equipment, its location and current status.</p>
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <a asp-controller="Assets" asp-action="Index" class="btn btn-light">View equipment</a>
+    }
+    else
+    {
+        <a asp-area="Identity" asp-page="/Account/Login" class="btn btn-light me-2">Sign in</a>
+        <a asp-area="Identity" asp-page="/Account/Register" class="btn btn-outline-light">Create account</a>
+    }
+</section>
+@if (User.Identity?.IsAuthenticated == true)
+{
+    <h2 class="h4">Inventory overview</h2>
+    <div class="row g-3" id="inventory-summary">
+        @foreach (var item in new[] { "Total", "Available", "Assigned", "Repair" })
+        {
+            <div class="col-6 col-lg-3"><div class="card shadow-sm h-100"><div class="card-body"><div class="text-muted">@item</div><div class="display-6" id="summary-@item.ToLowerInvariant()">–</div></div></div></div>
+        }
+    </div>
+    <p id="summary-error" class="text-danger mt-3" role="status"></p>
+}
+@section Scripts {
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <script src="~/js/dashboard.js" asp-append-version="true"></script>
+    }
+}
