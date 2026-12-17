@@ -59,3 +59,5 @@ The app is a course prototype. Real email delivery, public hosting and productio
 ## AI use
 
 AI assistance was used to review sampled lecture frames, plan the implementation, produce and review code, and test the application. This is an adaptation of course concepts, not a verbatim copy of the teacher's application.
+
+See the [final submission checklist](docs/Submission-Checklist.md) for a requirement-to-evidence map.

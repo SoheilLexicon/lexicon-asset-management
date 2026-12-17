@@ -20,3 +20,5 @@
 - Final build recheck on 17 Dec: zero errors and zero warnings. SQL Express running; local HTTPS homepage returned HTTP 200.
 - Final Admin/User login recheck: both passed; Admin controls visible only for Admin; API returned total 3, available 1, assigned 1, repair 1.
 - Local development certificate exists but is not currently trusted, verified with a check-only command.
+
+- Release reserve publish tested on a separate local HTTPS port: homepage HTTP 200, ordinary-user sign-in passed, SQL summary returned three sample assets. The temporary reserve test process was stopped without stopping the main app. The reserve still requires the installed .NET runtime, local SQL Express and development certificate.
