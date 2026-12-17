@@ -1,4 +1,4 @@
-﻿# Presentation — IT Asset Management, 17–18 December 2026
+# Presentation — IT Asset Management, 17–18 December 2026
 
 **Target: 18 minutes including questions.** Use this as speaking support; do not memorize or claim work you did not personally do.
 
@@ -30,6 +30,17 @@ Live demo (5 min):
 5. Logga ut och logga in med vanlig användare: visa att ändringsknapparna saknas.
 6. Visa API:t /api/assets/summary och förklara JSON-resultatet.
 
+
+### Koppling till kursens EF Core-exempel (stöd vid frågor)
+
+- I raketexemplet motsvarar klassen Rocket en tabell. I mitt projekt motsvarar Asset och Category tabellerna Assets och Categories.
+- Läraren visar hur DbContext representerar databasen. Här heter den ApplicationDbContext och skickas till controllern genom dependency injection.
+- Add och SaveChanges sparar en ny rad. Mitt webbprojekt använder Add och SaveChangesAsync.
+- Find, Where och ToList används för läsning och sökning. I mitt projekt används bland annat FindAsync, Where och ToListAsync.
+- Lärarens Rocket/RocketCrew visar en relation mellan två tabeller. Här har varje Asset en CategoryId; flera Assets kan tillhöra samma Category. Include hämtar även kategoriuppgiften.
+- Visa gärna Data/ApplicationDbContext.cs, Models/Asset.cs, Models/Category.cs och Controllers/AssetsController.cs om läraren vill se hur principerna används i webbappen.
+
+Detta är en jämförelse med utvalda kursbilder från 9–11 november, inte ett påstående att koden är identisk med lärarens. Anpassa förklaringen så att du kan beskriva den med egna ord.
 ## 4. Experience and reflection (3 min)
 
 Anpassa följande punkter efter din verkliga upplevelse.
