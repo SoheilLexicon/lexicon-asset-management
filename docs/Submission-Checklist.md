@@ -13,7 +13,7 @@ This checklist maps the presentation and submission requirements to the project 
 | Project planning, tasks, timeline | [Project plan](Project-Plan.md) | Documented |
 | Sitemap, wireframe, UML use cases/class diagram, ERD | [System design](System-Design.md) | Documented |
 | Installation and execution instructions | [README](../README.md) | Documented |
-| Testing and demonstration | [Test results](Test-Results.md) and [Swedish presentation script](Presentation-Manus-Svenska.md) | Tested locally; rehearsal remains |
+| Testing and demonstration | [Test results](Test-Results.md) and [Swedish presentation script](Presentation-Manus-Svenska.md) | Tested locally; normal HTTPS validation passed; rehearsal remains |
 | Development reflection and AI use | [Swedish presentation script](Presentation-Manus-Svenska.md) and [README](../README.md) | Speaking prompts; presenter must personalize honestly |
 | Accessible GitHub repository | [Public repository](https://github.com/SoheilLexicon/lexicon-asset-management) | Published and verified on 17 Dec |
 

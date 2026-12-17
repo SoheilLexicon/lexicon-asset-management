@@ -54,7 +54,7 @@ Use the fictional accounts admin@assetdemo.invalid and viewer@assetdemo.invalid 
 
 Local smoke tests verified authentication, authorization, registration and local email confirmation, create/edit/delete persistence, search, validation, antiforgery and API access. See docs/Test-Results.md.
 
-The app is a course prototype. Real email delivery, public hosting and production hardening are not implemented. The development HTTPS certificate was reported untrusted on this workstation. The app binds to localhost for local demonstration.
+The app is a course prototype. Real email delivery, public hosting and production hardening are not implemented. Local development HTTPS was verified on the demonstration workstation on 17 Dec 2026 using normal certificate validation. A different workstation may still need to trust its own ASP.NET development certificate. The app binds to localhost for local demonstration.
 
 ## AI use
 

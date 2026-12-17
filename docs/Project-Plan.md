@@ -30,4 +30,4 @@ The course's final-project week is 14–18 December 2026. The sequence below des
 | Submission preparation | README, diagrams, speaking notes, Release reserve and backup | Verification | Prepared on 17 Dec |
 | Presentation | Confirm Teams slot, make GitHub accessible, rehearse and demonstrate | Submission preparation | Target 18 Dec, slot to be confirmed |
 
-The focus is a small working course prototype rather than adding new features before the deadline. The public GitHub repository was published and verified on 17 Dec. Remaining risks: local HTTPS trust and rehearsal.
+The focus is a small working course prototype rather than adding new features before the deadline. The public GitHub repository was published and verified on 17 Dec. Local HTTPS trust and homepage access were verified on 17 Dec. Remaining tasks: confirm the Teams slot and rehearse the demonstration.

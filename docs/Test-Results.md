@@ -14,12 +14,12 @@
 - New registration, local confirmation link, login and ordinary access: passed.
 - Temporary QA asset and registration test account removed; three fictional sample assets remain.
 - First form-post test lacked Razor hidden culture fields; repeated with the actual form fields, then passed.
-- Development certificate untrusted; automated local loopback HTTPS tests only bypassed certificate verification in the test client.
+- During initial testing, the development certificate was untrusted; automated local loopback HTTPS tests bypassed certificate verification in the test client only.
 - Desktop public homepage screenshot visually reviewed. Authenticated inventory HTML was fetched after real Admin login and rendered with its served CSS in a static desktop preview at 1280px and an iframe at a 390px mobile viewport. Both layouts are readable; the table uses intentional horizontal scrolling on mobile. Scripts and antiforgery tokens were removed from the static preview, so interactive mobile browser behavior was not verified. Public deployment and actual email delivery are out of scope.
 
 - Final build recheck on 17 Dec: zero errors and zero warnings. SQL Express running; local HTTPS homepage returned HTTP 200.
 - Final Admin/User login recheck: both passed; Admin controls visible only for Admin; API returned total 3, available 1, assigned 1, repair 1.
-- Local development certificate exists but is not currently trusted, verified with a check-only command.
+- Final HTTPS readiness check on 17 Dec: the existing localhost ASP.NET development certificate is now trusted (dotnet dev-certs https --check --trust returned exit code 0). The running homepage returned HTTP 200 using curl with normal TLS certificate validation enabled (exit code 0). No application code or certificate-validation settings were changed.
 
 - Release reserve publish tested on a separate local HTTPS port: homepage HTTP 200, ordinary-user sign-in passed, SQL summary returned three sample assets. The temporary reserve test process was stopped without stopping the main app. The reserve still requires the installed .NET runtime, local SQL Express and development certificate.
 
