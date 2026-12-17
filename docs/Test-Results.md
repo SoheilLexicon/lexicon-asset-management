@@ -24,3 +24,5 @@
 - Release reserve publish tested on a separate local HTTPS port: homepage HTTP 200, ordinary-user sign-in passed, SQL summary returned three sample assets. The temporary reserve test process was stopped without stopping the main app. The reserve still requires the installed .NET runtime, local SQL Express and development certificate.
 
 - GitHub publication verified on 17 Dec: public repository under SoheilLexicon, main branch uploaded successfully, remote and local source commit matched, and README/checklist could be retrieved from the public repo.
+
+- Clean-clone verification: cloned the public repository to a separate directory, restored local EF tooling and NuGet packages, built with zero warnings and zero errors, and listed both migrations. Matched dotnet-ef to the EF Core runtime (10.0.16). Applied the two migrations to a new uniquely named temporary SQL Express QA database, verified Identity/Assets/Categories tables and four seeded categories. Removed only the newly created QA database after the test; original demonstration database left unchanged.
