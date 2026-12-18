@@ -26,3 +26,11 @@
 - GitHub publication verified on 17 Dec: public repository under SoheilLexicon, main branch uploaded successfully, remote and local source commit matched, and README/checklist could be retrieved from the public repo.
 
 - Clean-clone verification: cloned the public repository to a separate directory, restored local EF tooling and NuGet packages, built with zero warnings and zero errors, and listed both migrations. Matched dotnet-ef to the EF Core runtime (10.0.16). Applied the two migrations to a new uniquely named temporary SQL Express QA database, verified Identity/Assets/Categories tables and four seeded categories. Removed only the newly created QA database after the test; original demonstration database left unchanged.
+
+## Presentation-day verification - 2026-12-18
+
+- Rebuilt the existing project: zero errors and zero warnings.
+- SQL Server Express was running; the original demonstration database contained three fictional assets, four categories and two applied migrations. Read-only verification; no database changes.
+- Restarted the application on localhost after it was found stopped. The trusted local ASP.NET development certificate passed the check, and the homepage returned HTTP 200 with normal TLS validation. Anonymous API access returned HTTP 401.
+- Confirmed the listening addresses were loopback only (127.0.0.1 and ::1).
+- Confirmed the public GitHub main branch matched the previously published local source before this documentation update. No application code was changed.
